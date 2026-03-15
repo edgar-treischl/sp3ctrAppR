@@ -1,0 +1,6 @@
+services:
+  shinyapp:
+    image: ghcr.io/edgar-treischl/spectreboard:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped

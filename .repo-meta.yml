@@ -1,0 +1,16 @@
+name: SpectrApp in R
+description: SpectrApp in R
+status: archive
+dev_path: apps
+role: project
+tags:
+  - apps
+language: R
+setup:
+  - Rscript app.R
+env: []
+services: []
+depends_on: []
+workspace: []
+update_strategy: []
+priority: []
